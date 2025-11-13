@@ -9,11 +9,13 @@ export class ProductsService {
         this.products = [
         {
             "id": 1,
-            "name": "Biscoito"
+            "name": "Biscoito",
+            "price":5
         },
         {
             "id": 2,
-            "name": "Morango"
+            "name": "Morango",
+            "price":5
         }
         ]
 
