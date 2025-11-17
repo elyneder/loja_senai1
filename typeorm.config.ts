@@ -1,5 +1,9 @@
+import { Employee } from 'src/employee/employee.entity';
 import { Product } from './src/products/products.entity';
 import { DataSource } from 'typeorm';
+import { Venda } from 'src/venda/venda.entity';
+import { ItemVenda } from 'src/venda/itemVenda.entity';
+import { Customer } from 'src/customers/customers.entity';
 
 export default new DataSource({
   type: 'mysql',
@@ -8,6 +12,6 @@ export default new DataSource({
   username: 'root',
   password: '',
   database: 'curso',
-  entities: [Product],
+  entities: [Product,Customer, Employee, Venda, ItemVenda],
   migrations: ['dist/migrations/*.js'],
 });

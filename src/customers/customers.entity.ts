@@ -17,4 +17,5 @@ export class Customer {
 
   @Column({ type: 'date', nullable: true })
   birthDate: Date;
+
 }
