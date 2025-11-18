@@ -1,6 +1,6 @@
 import { Entity, PrimaryGeneratedColumn, Column, ManyToOne } from 'typeorm';
 import { Venda } from './venda.entity';
-import { Product } from '../products/products.entity';
+import { Produto } from '../products/products.entity';
 
 @Entity()
 export class ItemVenda {
@@ -19,6 +19,6 @@ export class ItemVenda {
   @ManyToOne(() => Venda, (venda) => venda.itens, { onDelete: 'CASCADE' })
   venda: Venda;
 
-  @ManyToOne(() => Product, { eager: true })
-  produto: Product;
+  @ManyToOne(() => Produto, { eager: true })
+  produto: Produto;
 }

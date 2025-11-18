@@ -1,5 +1,5 @@
 import { Entity, PrimaryGeneratedColumn, Column, ManyToOne } from 'typeorm';
-import { Employee } from '../employee/employee.entity';
+import { Funcionario } from '../funcionario/funcionario.entity';
 import { OneToMany } from 'typeorm'
 import { ItemVenda } from '../venda/itemVenda.entity';
 
@@ -15,10 +15,10 @@ export class Venda {
   @Column('decimal', { precision: 10, scale: 2 })
   total: number;
 
-  @ManyToOne(() => Employee, { eager: true })
-  funcionario: Employee;
+  @ManyToOne(() => Funcionario, { eager: true })
+  funcionario: Funcionario;
 
   @OneToMany(() => ItemVenda, (item) => item.venda, { cascade: true })
-itens: ItemVenda[];
+  itens: ItemVenda[];
 
 }

@@ -2,7 +2,7 @@ import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { Venda } from './venda.entity';
-import { Employee } from '../employee/employee.entity';
+import { Funcionario } from '../funcionario/funcionario.entity';
 
 @Injectable()
 export class VendaService {
@@ -10,8 +10,8 @@ export class VendaService {
     @InjectRepository(Venda)
     private vendaRepo: Repository<Venda>,
 
-    @InjectRepository(Employee)
-    private funcRepo: Repository<Employee>,
+    @InjectRepository(Funcionario)
+    private funcRepo: Repository<Funcionario>,
   ) {}
 
   // GET

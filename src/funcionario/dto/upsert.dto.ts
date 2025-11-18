@@ -9,10 +9,5 @@ export class UpsertDTO {
     email: string;
 
     @IsNotEmpty()
-    phone: string;
-
-    @IsNotEmpty()
-    Salary: number;
+    idade: number;
 }
-
-
